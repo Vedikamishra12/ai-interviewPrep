@@ -1,5 +1,5 @@
-// import User from "../models/user.js";
-// import { genToken } from "../config/token.js";
+import User from "../models/user.js";
+import { genToken } from "../config/token.js";
 
 // export const googleAuth=async(req,res)=>{
 //     try{
@@ -24,15 +24,6 @@
 //     }
 // }
 
-// export const logout=async(req,res)=>{
-//     try{
-//          await res.clearCookie("token");
-//             return res.status(200).json({message: "Logged out successfully"});
-//     }catch(error){
-//         console.error("Error in logout:", error);
-//         return res.status(500).json({message: "Internal server error"});
-//     }
-// }
 
 export const googleAuth = async (req, res) => {
     try {
@@ -68,3 +59,13 @@ export const googleAuth = async (req, res) => {
         });
     }
 };
+
+export const logout=async(req,res)=>{
+    try{
+         await res.clearCookie("token");
+            return res.status(200).json({message: "Logged out successfully"});
+    }catch(error){
+        console.error("Error in logout:", error);
+        return res.status(500).json({message: "Internal server error"});
+    }
+}
