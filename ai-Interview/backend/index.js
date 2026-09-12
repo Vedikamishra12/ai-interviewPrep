@@ -11,8 +11,12 @@ import paymentRouter from "./routes/paymentRoute.js";
 dotenv.config();
 
 const app=express();
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://ai-interviewprep-frontend.onrender.com"
+];
 app.use(cors({
-    origin: "https://ai-interviewprep-frontend.onrender.com",
+    origin: "allowedOrigins",
     credentials: true
 }))
 
