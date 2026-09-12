@@ -11,7 +11,8 @@ import InterviewHistory from "./pages/InterviewHistory.jsx";
 import Pricing from "./pages/Pricing.jsx";
 import InterviewReport from "./pages/InterviewReport.jsx";
 
-export const ServerUrl = "https://ai-interviewprep-1-8t2v.onrender.com";
+// export const ServerUrl = "https://ai-interviewprep-1-8t2v.onrender.com";
+export const ServerUrl = "";
 
 function App() {
   const dispatch = useDispatch();
