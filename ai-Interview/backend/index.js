@@ -11,6 +11,12 @@ import paymentRouter from "./routes/paymentRoute.js";
 dotenv.config();
 
 const app=express();
+
+
+app.use(express.json());
+app.use(cookieParser());
+
+
 const allowedOrigins = [
   "http://localhost:5173",
   "https://ai-interviewprep-frontend.onrender.com"
@@ -26,9 +32,6 @@ app.use(cors({
   credentials: true
 }));
 
-
-app.use(cookieParser());
-app.use(express.json());
 
 app.use("/api/auth",authRouter)
 app.use("/api/user",userRouter)
