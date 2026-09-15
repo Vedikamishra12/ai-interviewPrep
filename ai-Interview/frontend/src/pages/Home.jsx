@@ -166,7 +166,7 @@ function Home() {
               {
                 image: resumeImg,
                 icon: <BsFileEarmarkText size={20} />,
-                title: "Resume Baes Interview",
+                title: "Resume Based Interview",
                 desc: "Project-specific questions based on uploaded resume.",
               },
               {
